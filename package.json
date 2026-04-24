@@ -1,0 +1,23 @@
+{
+  "name": "tailwind-to-design-md",
+  "version": "0.1.0",
+  "description": "Convert a Tailwind CSS config + globals.css into a DESIGN.md file for AI coding agents",
+  "type": "module",
+  "bin": {
+    "tailwind-to-design-md": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "example": "tsx src/cli.ts --config examples/shadcn/tailwind.config.ts --css examples/shadcn/globals.css --out examples/shadcn/DESIGN.md"
+  },
+  "dependencies": {
+    "jiti": "^1.21.0",
+    "picocolors": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
